@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happyy Monthversary 10 Monthh Maa Cute Little Pwincess</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #ffe6f0;  /* pink muda */
+      color: #550033;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-align: center;
+      overflow: hidden;
+    }
+    .container {
+      position: relative;
+      z-index: 1;
+      padding: 2rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1.5rem;
+      color: #880055;
+    }
+    p {
+      white-space: pre-line;
+      font-size: 1.2rem;
+      line-height: 1.6;
+      background: rgba(255, 255, 255, 0.8);
+      padding: 1rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .play-button {
+      margin-top: 1.5rem;
+      padding: 0.8rem 1.6rem;
+      background: #ff66aa;
+      color: white;
+      font-size: 1rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .hearts {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .heart {
+      position: absolute;
+      font-size: 2rem;
+      opacity: 0.8;
+      animation: floatUp 10s linear infinite;
+    }
+    @keyframes floatUp {
+      0% {
+        transform: translateY(20px) scale(0.8);
+        opacity: 0;
+      }
+      10% {
+        opacity: 0.8;
+      }
+      50% {
+        transform: translateY(-100px) scale(1.1);
+      }
+      100% {
+        transform: translateY(-200px) scale(0.9);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body onload="tryPlayAudio()">
+  <div class="hearts">
+    <div class="heart" style="left:10%; animation-delay:0s;">❤</div>
+    <div class="heart" style="left:30%; animation-delay:2s;">❣️</div>
+    <div class="heart" style="left:60%; animation-delay:4s;">💗</div>
+    <div class="heart" style="left:80%; animation-delay:6s;">💕</div>
+  </div>
+
+  <div class="container">
+    <h1>HAPPYY MONTHVERSARYYY 10 MONTHH MAA CUTE LITTLE PWINCESS❣️🫅</h1>
+    <p>
+happyyy monthversaryyy 10 monthhh maa pwincess❣️🫅 okayyy babyyy get readyyy for a super silly, super romantic, and super giddy message that will make you grin like a cheeky little starr ✨🥳
+
+can you believeee ittt, ten whole monthsss of our crazy little love adventureee 😝💖 every dayyy with you is like a sugar rush mixed with a comedy show and a fairytale all rolled into oneee 🍭🎭📖 i am still amazed that someone as adorablee, fiercee, and wonderfully weird as you chose me to be your partner in crimeee 🫡💕
+
+you are my favorite joke that never gets olddd, my midnight snack that always hits the spottt, and my cutest distraction when i should be doing serious grown up thingssss 🍪🤪 even when you do the tiniest silly things — like that dramatic eyebrow raise or the way you say my name with extra vowels — my heartt does a happy danceee each timeee 💃🏼💓
+
+remember when we tried to be normal for a day and failed so epicallyyy that we ended up rolling on the floorr laughingg until our faces hurttt 😂🤣 those moments are my treasureee chest of giggles and glowsss, and i would trade a thousand boringyy days for one more of those with youu 🥰🔒
+
+thank youuu for loving me in the messiest, goofiest, truest wayy possiblee 🙏💞 you make my mornings sunniery, my lunches taste betterr, and my nights filled with strange little dreams about marshmallows and youu 🥲🍡 your hugs fix my broken brain better than any superhero cape could ever dooo 🦸‍♂️💘
+
+todayyy we celebratee ten months of silly nicknames, inside jokes, tiny fights that melt into cuddles, and a million little “remember when” moments that make our story so speciall 🌈📚 i promiseee to keep being your most loyal pwince, your loudest cheerleader, and your number one goofball whenever you need meee 🫶🤴
+
+so let us throw confetti in the airrr — imaginary confetti because we are too lazy to clean up real confetti — and dance like nobody is watchingg, even if the neighbors are definitely judgingg us with curiosityyy 🪩🎉✨ i am readyyy to make ten more months feel like ten more magical lifetimess with youu 💫💞
+
+happy 10 monthss my silliest, sweetest, most precious pwincessss 👑❣️ you are my favorite weirdo, my forever snack buddy, and the only person who can make my heart do somersaults and my brain go jumpy in the best wayy possiblee 🥳💓
+
+i loveee you more than all the extra letters in this messages — and that is a lottttttttttttttttttttttttttttttt 😍💕 mwaaaa mwaaaa mwaaaa my babyyy, let us keep being ridiculouslly happy together, now and alwayss 🥰💖 awaffuuu soo muchh babyy togetherrr everr andd foreverrr we will babyyyy❣️💋
+    </p>
+    <button class="play-button" onclick="playAudio()">🎧 Play Romantic Instrumental</button>
+  </div>
+
+  <audio id="bg-audio" src="https://link.ashamaluevmusic.com/fUVN" loop></audio>
+
+  <script>
+    function playAudio() {
+      const a = document.getElementById('bg-audio');
+      if (a) {
+        a.play().catch(err => {
+          console.log('Auto-play blocked, user interaction needed', err);
+        });
+      }
+    }
+    function tryPlayAudio() {
+      playAudio();
+    }
+  </script>
+</body>
+</html>
